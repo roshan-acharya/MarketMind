@@ -1,0 +1,48 @@
+{
+  "Hotel": {
+    "Dashain": [
+      {"item":"Family Staycation","confidence":0.96},
+      {"item":"Resort Package","confidence":0.94},
+      {"item":"Festival Buffet","confidence":0.90}
+    ],
+    "Tihar": [
+      {"item":"Festival Dinner","confidence":0.95},
+      {"item":"Stay Package","confidence":0.90},
+      {"item":"Couple Stay","confidence":0.87}
+    ],
+    "Teej": [
+      {"item":"Ladies Lunch Package","confidence":0.95},
+      {"item":"Wellness Stay","confidence":0.89}
+    ],
+    "Holi": [
+      {"item":"Pool Party","confidence":0.96},
+      {"item":"Weekend Stay","confidence":0.91}
+    ],
+    "Chhath": [
+      {"item":"Pilgrim Accommodation","confidence":0.88},
+      {"item":"Family Rooms","confidence":0.83}
+    ],
+    "JanaiPurnima": [
+      {"item":"Pilgrim Stay","confidence":0.90},
+      {"item":"Trek Lodge","confidence":0.86}
+    ],
+    "GaiJatra": [
+      {"item":"Heritage Hotel","confidence":0.80}
+    ],
+    "KrishnaJanmashtami": [
+      {"item":"Temple Visitor Stay","confidence":0.82}
+    ],
+    "IndraJatra": [
+      {"item":"Kathmandu Heritage Stay","confidence":0.94},
+      {"item":"Festival View Rooms","confidence":0.90}
+    ],
+    "MagheSankranti": [
+      {"item":"Winter Staycation","confidence":0.85},
+      {"item":"Hot Spring Package","confidence":0.80}
+    ],
+    "MahaShivaratri": [
+      {"item":"Pilgrim Stay","confidence":0.96},
+      {"item":"Temple View Rooms","confidence":0.91}
+    ]
+  }
+}

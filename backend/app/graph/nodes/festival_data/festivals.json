@@ -1,0 +1,59 @@
+{
+  "festival_calendar": [
+    {
+      "festival": "JanaiPurnima",
+      "start_date": "2026-08-25",
+      "end_date": "2026-08-25"
+    },
+    {
+      "festival": "GaiJatra",
+      "start_date": "2026-08-29",
+      "end_date": "2026-08-29"
+    },
+    {
+      "festival": "KrishnaJanmashtami",
+      "start_date": "2026-09-04",
+      "end_date": "2026-09-04"
+    },
+    {
+      "festival": "Teej",
+      "start_date": "2026-09-14",
+      "end_date": "2026-09-14"
+    },
+    {
+      "festival": "IndraJatra",
+      "start_date": "2026-09-25",
+      "end_date": "2026-09-25"
+    },
+    {
+      "festival": "Dashain",
+      "start_date": "2026-10-11",
+      "end_date": "2026-10-25"
+    },
+    {
+      "festival": "Tihar",
+      "start_date": "2026-11-07",
+      "end_date": "2026-11-11"
+    },
+    {
+      "festival": "Chhath",
+      "start_date": "2026-11-15",
+      "end_date": "2026-11-15"
+    },
+    {
+      "festival": "MagheSankranti",
+      "start_date": "2027-01-14",
+      "end_date": "2027-01-14"
+    },
+    {
+      "festival": "MahaShivaratri",
+      "start_date": "2027-02",
+      "end_date": "2027-02"
+    },
+    {
+      "festival": "Holi",
+      "start_date": "2027-03",
+      "end_date": "2027-03"
+    }
+  ]
+}

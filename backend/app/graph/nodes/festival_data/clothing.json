@@ -1,0 +1,53 @@
+{
+  "Clothing": {
+    "Dashain": [
+      {"item":"Traditional Wear","confidence":0.99},
+      {"item":"Kids Clothing","confidence":0.97},
+      {"item":"Shoes","confidence":0.95},
+      {"item":"Accessories","confidence":0.88}
+    ],
+    "Tihar": [
+      {"item":"Ethnic Wear","confidence":0.95},
+      {"item":"Party Wear","confidence":0.91},
+      {"item":"Gift Clothing","confidence":0.88}
+    ],
+    "Teej": [
+      {"item":"Red Saree","confidence":0.99},
+      {"item":"Blouse","confidence":0.96},
+      {"item":"Women's Accessories","confidence":0.95}
+    ],
+    "Holi": [
+      {"item":"White T-Shirts","confidence":0.98},
+      {"item":"Casual Wear","confidence":0.90},
+      {"item":"Caps & Sunglasses","confidence":0.82}
+    ],
+    "Chhath": [
+      {"item":"Traditional Saree","confidence":0.97},
+      {"item":"Dhoti","confidence":0.91}
+    ],
+    "JanaiPurnima": [
+      {"item":"Rakhi","confidence":0.97},
+      {"item":"Traditional Kurta","confidence":0.81}
+    ],
+    "GaiJatra": [
+      {"item":"Traditional Costume","confidence":0.72},
+      {"item":"Festival Costume","confidence":0.68}
+    ],
+    "KrishnaJanmashtami": [
+      {"item":"Krishna Costume","confidence":0.82},
+      {"item":"Traditional Wear","confidence":0.78}
+    ],
+    "IndraJatra": [
+      {"item":"Newari Dress","confidence":0.83},
+      {"item":"Festival Costume","confidence":0.79}
+    ],
+    "MagheSankranti": [
+      {"item":"Winter Wear","confidence":0.94},
+      {"item":"Thermal Clothing","confidence":0.89}
+    ],
+    "MahaShivaratri": [
+      {"item":"Traditional White Wear","confidence":0.85},
+      {"item":"Shawls","confidence":0.80}
+    ]
+  }
+}

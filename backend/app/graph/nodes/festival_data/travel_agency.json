@@ -1,0 +1,48 @@
+{
+  "TravelAgency": {
+    "Dashain": [
+      {"item":"Domestic Travel","confidence":0.99},
+      {"item":"Trekking Packages","confidence":0.97},
+      {"item":"Flight Booking","confidence":0.95}
+    ],
+    "Tihar": [
+      {"item":"Autumn Tours","confidence":0.94},
+      {"item":"Airport Transfer","confidence":0.90},
+      {"item":"Family Tours","confidence":0.87}
+    ],
+    "Teej": [
+      {"item":"Temple Tour","confidence":0.95},
+      {"item":"Women Group Tour","confidence":0.90}
+    ],
+    "Holi": [
+      {"item":"Festival Tours","confidence":0.93},
+      {"item":"Resort Trips","confidence":0.89}
+    ],
+    "Chhath": [
+      {"item":"Janakpur Tour","confidence":0.96},
+      {"item":"Terai Travel","confidence":0.94}
+    ],
+    "JanaiPurnima": [
+      {"item":"Gosaikunda Trek","confidence":0.98},
+      {"item":"Pilgrimage Tour","confidence":0.94}
+    ],
+    "GaiJatra": [
+      {"item":"Kathmandu Heritage Tour","confidence":0.82},
+      {"item":"Photography Tour","confidence":0.79}
+    ],
+    "KrishnaJanmashtami": [
+      {"item":"Patan Temple Tour","confidence":0.88}
+    ],
+    "IndraJatra": [
+      {"item":"Kathmandu Festival Tour","confidence":0.95},
+      {"item":"Cultural Tour","confidence":0.91}
+    ],
+    "MagheSankranti": [
+      {"item":"Winter Holiday Package","confidence":0.74}
+    ],
+    "MahaShivaratri": [
+      {"item":"Pashupatinath Pilgrimage","confidence":0.98},
+      {"item":"Religious Tour","confidence":0.93}
+    ]
+  }
+}

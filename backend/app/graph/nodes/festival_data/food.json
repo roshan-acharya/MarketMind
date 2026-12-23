@@ -1,0 +1,50 @@
+{
+  "Food": {
+    "Dashain": [
+      {"item":"Festive family thali specials","confidence":0.97},
+      {"item":"Homemade mithai boxes","confidence":0.95},
+      {"item":"Dashain feast set menus","confidence":0.93}
+    ],
+    "Tihar": [
+      {"item":"Deusi-bhailo sweet platters","confidence":0.96},
+      {"item":"Festive dessert boxes","confidence":0.94},
+      {"item":"Diya-lit dinner specials","confidence":0.91}
+    ],
+    "Teej": [
+      {"item":"Teej vegetarian thali","confidence":0.95},
+      {"item":"Fasting-friendly herbal tea sets","confidence":0.90}
+    ],
+    "Holi": [
+      {"item":"Colorful mocktail specials","confidence":0.96},
+      {"item":"Holi brunch set menus","confidence":0.92}
+    ],
+    "Chhath": [
+      {"item":"Traditional prasad boxes","confidence":0.94},
+      {"item":"Riverside picnic set menus","confidence":0.89}
+    ],
+    "JanaiPurnima": [
+      {"item":"Special puja thali","confidence":0.85},
+      {"item":"Traditional sweets","confidence":0.82}
+    ],
+    "GaiJatra": [
+      {"item":"Community feast packages","confidence":0.78},
+      {"item":"Festive snacks","confidence":0.75}
+    ],
+    "KrishnaJanmashtami": [
+      {"item":"Chhappan bhog platter","confidence":0.88},
+      {"item":"Makhan mishri specials","confidence":0.84}
+    ],
+    "IndraJatra": [
+      {"item":"Newari cuisine sets","confidence":0.87},
+      {"item":"Traditional momo platters","confidence":0.83}
+    ],
+    "MagheSankranti": [
+      {"item":"Winter comfort food boxes","confidence":0.92},
+      {"item":"Ghee and til sweets","confidence":0.89}
+    ],
+    "MahaShivaratri": [
+      {"item":"Fasting-friendly fruit platters","confidence":0.86},
+      {"item":"Jal (water) service specials","confidence":0.80}
+    ]
+  }
+}
